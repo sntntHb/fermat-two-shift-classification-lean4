@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Disproof of Theorem 3.2(I) and Symmetric Classification for Fermat-Type Difference Equations (arXiv:2502.02940)"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/fermat-two-shift-classification-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-09"
