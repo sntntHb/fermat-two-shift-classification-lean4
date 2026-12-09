@@ -3,6 +3,7 @@
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0_(Init--only)-blue)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![unsolved-science PR #4729](https://img.shields.io/badge/unsolved--science-PR%20%234729-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4729)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24990798.svg)](https://doi.org/10.5281/zenodo.24990798)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) formalization addressing **Section 3, Theorem 3.2(I)** (`\label{th5}`, lines 412–440; Case 3, lines 716–811) and **Open Problem 2** (line 405, originally Liu & Yang 2016) of `arXiv:2502.02940` (*On meromorphic solutions of certain Fermat-type difference and analogues equations*, `FORM-21034`).
 
